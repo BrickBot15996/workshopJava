@@ -17,16 +17,6 @@ public class TeleOpBindings extends Bindings {
 
     @Override
     public void update(@NotNull Gamepad gamepad1, @NotNull Gamepad gamepad2) {
-        if (gamepad1.right_trigger > 0.5) {
-            robot.intake.setIntakeState(Intake.IntakeState.ON);
-        }
-        else {
-            robot.intake.setIntakeState(Intake.IntakeState.OFF);
-        }
-
-        if (gamepad1.optionsWasPressed()) {
-            robot.mecanumDrive.setHeading(Math.PI, AngleUnit.RADIANS);
-        }
     }
 
 }

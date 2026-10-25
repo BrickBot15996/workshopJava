@@ -18,12 +18,9 @@ public class RobotHardware extends Robot {
     public Gamepad gamepad2;
 
     private RobotHardware() {
-        intake = new Intake();
-        mecanumDrive = new MecanumDrive()
-                .setDrivingMode(MecanumDrive.DrivingMode.FIELD_CENTRIC)
-                .setSteeringBindings(MecanumDrive.SteeringBindings.RIGHT_STICK)
-                .setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE)
-                .setIsLocalizationEnabled(false);
+//        mecanumDrive = new MecanumDrive()
+//                .setSteeringBindings(MecanumDrive.SteeringBindings.RIGHT_STICK)
+//                .setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
     }
 
     public static RobotHardware getInstance() {
