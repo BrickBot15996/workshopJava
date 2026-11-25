@@ -8,6 +8,7 @@ import brickbot.quickstart.opmode.BrickOpMode;
 
 @TeleOp(name = "TeleOpExample", group = "Examples")
 @brickbot.quickstart.opmode.annotations.Robot(robot = RobotHardware.class)
+//!!!
 @brickbot.quickstart.opmode.annotations.Bindings(bindings = TeleOpBindings.class)
 public class TeleOpExample extends BrickOpMode {
     @Override

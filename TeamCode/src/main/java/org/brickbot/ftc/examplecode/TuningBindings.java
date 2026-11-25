@@ -14,29 +14,13 @@ public class TuningBindings extends Bindings {
 
     @Override
     public void update(@NotNull Gamepad gamepad1, @NotNull Gamepad gamepad2) {
-        if (gamepad1.circle) {
-            robot.mecanumDrive.rearRight.setPower(1);
+        if(gamepad1.right_trigger >0.5)
+        {
+            robot.intake.setIntakeState(Intake.IntakeState.ON);
         }
-        else {
-            robot.mecanumDrive.rearRight.setPower(0);
-        }
-        if (gamepad1.triangle) {
-            robot.mecanumDrive.frontRight.setPower(1);
-        }
-        else {
-            robot.mecanumDrive.frontRight.setPower(0);
-        }
-        if (gamepad1.square) {
-            robot.mecanumDrive.frontLeft.setPower(1);
-        }
-        else {
-            robot.mecanumDrive.frontLeft.setPower(0);
-        }
-        if (gamepad1.x) {
-            robot.mecanumDrive.rearLeft.setPower(1);
-        }
-        else {
-            robot.mecanumDrive.rearLeft.setPower(0);
+        else
+        {
+            robot.intake.setIntakeState(Intake.IntakeState.OFF);
         }
     }
 }

@@ -22,7 +22,6 @@ public class Intake extends Subsystem {
         public double getPower() {
             return power;
         }
-
         IntakeState(double power) {
             this.power = power;
         }

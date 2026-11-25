@@ -17,6 +17,12 @@ public class TeleOpBindings extends Bindings {
 
     @Override
     public void update(@NotNull Gamepad gamepad1, @NotNull Gamepad gamepad2) {
+        //daca apas un buton atunci se intampla ceva
+
+        if(gamepad1.triangleWasPressed())
+        {
+            //fa ceva
+        }
     }
 
 }
