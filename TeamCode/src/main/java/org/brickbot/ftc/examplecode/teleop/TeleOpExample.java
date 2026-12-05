@@ -34,6 +34,10 @@ public class TeleOpExample extends BrickOpMode {
 
     @Override
     public void run() {
+            telemetry.addData("cross is pressed" , gamepad1.cross);
+            telemetry.addData("cross  was pressed" , gamepad1.crossWasPressed());
+            telemetry.addData("left trigger" , gamepad1.left_trigger);
+            telemetry.addData("shoer power" , RobotHardware.getInstance().shooter.getPower());
     }
 
 }

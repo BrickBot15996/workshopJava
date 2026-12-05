@@ -5,6 +5,7 @@ import com.qualcomm.robotcore.hardware.Gamepad;
 
 import org.brickbot.ftc.examplecode.subsystems.Intake;
 import org.brickbot.ftc.examplecode.subsystems.MecanumDrive;
+import org.brickbot.ftc.examplecode.subsystems.Shooter;
 import org.brickbot.ftc.examplecode.subsystems.Turret;
 
 import brickbot.quickstart.subsystems.Robot;
@@ -15,7 +16,7 @@ public class RobotHardware extends Robot {
     public Intake intake;
     public Turret turret;
     //public MecanumDrive mecanumDrive;
-
+    public Shooter shooter;
     public Gamepad gamepad1;
     public Gamepad gamepad2;
 
@@ -23,6 +24,7 @@ public class RobotHardware extends Robot {
         //se declara subsystems
         turret = new Turret();
         intake = new Intake();
+        shooter = new Shooter();
     }
 
     public static RobotHardware getInstance() {

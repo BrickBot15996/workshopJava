@@ -17,8 +17,8 @@ public final class Constants {
     public static class TurretConstants {
         private TurretConstants() {}
         //Servo Limits
-        public static double turretMinLimit = 0;
+        public static double turretMinLimit = 0.2;
         public static double constantServoPosition = 0.5;
-        public static double turretMaxLimit = 1;
+        public static double turretMaxLimit = 0.93;
     }
 }
